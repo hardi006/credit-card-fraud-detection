@@ -1,0 +1,6 @@
+review_limit,alerts,fraud_found,false_alerts,fraud_missed,precision_pct,recall_pct,additional_reviews,additional_fraud,additional_false_alerts,threshold
+50,50,45,5,51,90.0,46.9,,,,0.7916666667
+85,85,75,10,21,88.2,78.1,35,30,5,0.6165277778
+120,120,83,37,13,69.2,86.5,35,8,27,0.2191666667
+150,150,83,67,13,55.3,86.5,30,0,30,0.1301587302
+200,200,84,116,12,42.0,87.5,50,1,49,0.0836309524

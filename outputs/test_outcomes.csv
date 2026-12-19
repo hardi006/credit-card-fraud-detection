@@ -1,0 +1,5 @@
+result,count,median_amount,total_amount
+Detected fraud,69,1.5900000000,6337.8500000000
+Missed fraud,46,18.6700000000,10075.3800000000
+False alert,0,,0.0000000000
+Cleared legitimate,92461,20.0000000000,7961421.4100000001
